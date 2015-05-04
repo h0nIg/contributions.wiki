@@ -55,4 +55,5 @@
 2015-02-17 <a href="/mcafee/mysql-audit/issues/105" class="title">why using offset hotpatching?</a><br />
 2015-04-21 <a href="/MariaDB/server/pull/46" class="title">MDEV-7967: segfault after (re-)moving audit log file</a><br />
 2015-04-21 <a href="/MariaDB/server/pull/45" class="title">MDEV-8032: audit plugin - csv output broken</a><br />
-2015-04-26 <a href="/h0nIg/contributions/commits?author=h0nIg" class="title">          Pushed 1 commit to h0nIg/contributions</a><br />                                                                  
+2015-04-26 <a href="/h0nIg/contributions/commits?author=h0nIg" class="title">          Pushed 1 commit to h0nIg/contributions</a><br />
+2015-05-04 <a href="/Graylog2/graylog2-server/issues/1137" class="title">session invalidation starting too much executors</a><br />
