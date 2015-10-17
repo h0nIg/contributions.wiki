@@ -57,3 +57,8 @@
 2015-04-21 <a href="/MariaDB/server/pull/45" class="title">MDEV-8032: audit plugin - csv output broken</a><br />
 2015-04-26 <a href="/h0nIg/contributions/commits?author=h0nIg" class="title">          Pushed 1 commit to h0nIg/contributions</a><br />
 2015-05-04 <a href="/Graylog2/graylog2-server/issues/1137" class="title">session invalidation starting too much executors</a><br />
+2015-10-07 <a href="/cmprescott/ansible-xml/pull/34" class="title">feature request: get values of xpath</a><br />
+2015-10-15 <a href="/ansible/ansible-modules-extras/pull/1111" class="title">win_acl: windows 2008 fix + special account fix + strict fix</a><br />
+2015-10-16 <a href="/ansible/ansible-modules-extras/pull/1115" class="title">win_service_configure to create/modify services</a><br />
+2015-10-17 <a href="/ansible/ansible/pull/12806" class="title">added common user function to get global unique SID</a><br />
+2015-10-17 <a href="/ansible/ansible-modules-extras/pull/1117" class="title">win_owner to change owner</a><br />
