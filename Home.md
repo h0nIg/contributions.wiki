@@ -1,3 +1,4 @@
+2015-10-18 <a href="/ansible/ansible-modules-extras/pull/1119" class="title">win_acl_inheritance</a><br />
 2015-10-17 <a href="/ansible/ansible/pull/12806" class="title">added common user function to get global unique SID</a><br />
 2015-10-17 <a href="/ansible/ansible-modules-extras/pull/1117" class="title">win_owner to change owner</a><br />
 2015-10-16 <a href="/ansible/ansible-modules-extras/pull/1115" class="title">win_service_configure to create/modify services</a><br />
