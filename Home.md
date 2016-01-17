@@ -1,5 +1,17 @@
+2016-01-12 <a href="/ansible/ansible/pull/13812" class="title">added common user function to get global unique SID (with include statement)</a><br />
+2015-12-14 <a href="/ansible/ansible/pull/13542" class="title">ansible vault, ask pass: use default settings from ansible.cfg</a><br />
+2015-11-27 <a href="/ansible/ansible-modules-core/pull/2574" class="title">win_lineinfile: acl fix</a><br />
+2015-11-26 <a href="/ansible/ansible-modules-core/pull/2563" class="title">fix problem with file content and high cpu/out of memory errors</a><br />
+2015-11-25 <a href="/ansible/ansible/issues/13298" class="title">implement normpath and win_normpath filter</a><br />
+2015-11-24 <a href="/ansible/ansible/issues/13287" class="title">ansible inline vault</a><br />
+2015-11-20 <a href="/ansible/ansible-modules-extras/pull/1267" class="title">win_updates: fix race condition and missing property</a><br />
+2015-11-06 <a href="/ansible/ansible-modules-extras/pull/1213" class="title">win_share: add module to manage smb shares</a><br />
+2015-11-06 <a href="/ansible/ansible-modules-core/issues/2424" class="title">win_file: unable to create directory</a><br />
+2015-11-05 <a href="/ansible/ansible-modules-extras/pull/1208" class="title">win_nssm: account get fix</a><br />
+2015-10-27 <a href="/ansible/ansible-modules-extras/issues/1167" class="title">win_updates: win2008 + powershell 3 fails</a><br />
+2015-10-21 <a href="/ansible/ansible-modules-extras/pull/1135" class="title">win_nssm: strict fix + added dependencies,startmode,user/pw feature</a><br />
 2015-10-18 <a href="/ansible/ansible-modules-extras/pull/1119" class="title">win_acl_inheritance</a><br />
-2015-10-17 <a href="/ansible/ansible/pull/12806" class="title">added common user function to get global unique SID</a><br />
+2015-10-17 <a href="/ansible/ansible/pull/12806" class="title">added common user function to get global unique SID (without include statement)</a><br />
 2015-10-17 <a href="/ansible/ansible-modules-extras/pull/1117" class="title">win_owner to change owner</a><br />
 2015-10-16 <a href="/ansible/ansible-modules-extras/pull/1115" class="title">win_service_configure to create/modify services</a><br />
 2015-10-15 <a href="/ansible/ansible-modules-extras/pull/1111" class="title">win_acl: windows 2008 fix + special account fix + strict fix</a><br />
@@ -24,6 +36,7 @@
 2014-02-22 <a href="/Graylog2/graylog2-server/issues/447" class="title">make graceful shutdown possible</a><br />
 2013-12-02 <a href="/magro/memcached-session-manager/pull/32" class="title">host valve should support atleast the async attribute for tc7</a><br />
 2013-11-21 <a href="/t0xa/gelfj/pull/67" class="title">ensure that all resources are closed</a><br />
+
 2013-10-24 <a href="/dustin/java-memcached-client/pull/18" class="title">SPY-142 - added ability to use a prefix for keys</a><br />
 2013-10-23 <a href="/jenkinsci/jenkins/pull/982" class="title">added ability to get remote disk sizes</a><br />
 2013-08-17 <a href="/spring-projects/spring-security/pull/41" class="title">SEC-2260 - update pom/gradle to use current cas client library</a><br />
