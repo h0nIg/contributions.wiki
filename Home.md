@@ -1,3 +1,9 @@
+2016-02-11 <a href="/ansible/ansible/pull/14435" class="title">inventory.refresh_inventory does not refresh inventory._restriction</a><br />
+2016-02-11 <a href="/ansible/ansible/issues/14436" class="title">upgrade_to_ps3.ps1 - add memory fix for PS3</a><br />
+2016-02-10 <a href="/ansible/ansible/issues/14412" class="title">inventory.refresh_inventory does not refresh inventory._restriction</a><br />
+2016-02-04 <a href="/ansible/ansible/issues/14308" class="title">include_vars not respecting hash_behaviour</a><br />
+2016-02-01 <a href="/ansible/ansible/issues/14233" class="title">winrm/connector issue with 2.0.1-rc1</a><br />
+2016-01-29 <a href="/ansible/ansible/issues/14209" class="title">Include of handlers does nothing</a><br />
 2016-01-12 <a href="/ansible/ansible/pull/13812" class="title">added common user function to get global unique SID (with include statement)</a><br />
 2015-12-14 <a href="/ansible/ansible/pull/13542" class="title">ansible vault, ask pass: use default settings from ansible.cfg</a><br />
 2015-11-27 <a href="/ansible/ansible-modules-core/pull/2574" class="title">win_lineinfile: acl fix</a><br />
