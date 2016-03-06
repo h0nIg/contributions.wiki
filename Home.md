@@ -1,4 +1,4 @@
-<table><thead><tr><td colspan="2"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-02-19</td><td><a href="/ansible/ansible-modules-extras/pull/1690">mssql_db: new module (extended)</a></td></tr>
+<table><thead><tr><td colspan="2" align="center"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-02-19</td><td><a href="/ansible/ansible-modules-extras/pull/1690">mssql_db: new module (extended)</a></td></tr>
 
 <tr><td>2016-02-11</td><td><a href="/ansible/ansible/pull/14435">inventory.refresh_inventory does not refresh inventory._restriction</a></td></tr>
 
@@ -46,7 +46,7 @@
 
 <tr><td>2015-10-15</td><td><a href="/ansible/ansible-modules-extras/pull/1111">win_acl: windows 2008 fix + special account fix + strict fix</a></td></tr>
 
-</tbody></table><table><thead><tr><td colspan="2"><strong>misc</strong></td></tr></thead><tbody><tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
+</tbody></table><table><thead><tr><td colspan="2" align="center"><strong>misc</strong></td></tr></thead><tbody><tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
 
 <tr><td>2015-05-04</td><td><a href="/Graylog2/graylog2-server/issues/1137">session invalidation starting too much executors</a></td></tr>
 
