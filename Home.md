@@ -1,4 +1,8 @@
-<table><thead><tr><td colspan="2" align="center"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-02-19</td><td><a href="/ansible/ansible-modules-extras/pull/1690">mssql_db: new module (extended)</a></td></tr>
+<table><thead><tr><td colspan="2" align="left"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-04-20</td><td><a href="/ansible/ansible/issues/15493">vars_plugins vault password always empty</a></td></tr>
+
+<tr><td>2016-03-07</td><td><a href="/ansible/ansible-modules-extras/issues/1803">win_updates: undefined property</a></td></tr>
+
+<tr><td>2016-02-19</td><td><a href="/ansible/ansible-modules-extras/pull/1690">mssql_db: new module (extended)</a></td></tr>
 
 <tr><td>2016-02-11</td><td><a href="/ansible/ansible/pull/14435">inventory.refresh_inventory does not refresh inventory._restriction</a></td></tr>
 
@@ -46,7 +50,11 @@
 
 <tr><td>2015-10-15</td><td><a href="/ansible/ansible-modules-extras/pull/1111">win_acl: windows 2008 fix + special account fix + strict fix</a></td></tr>
 
-</tbody></table><table><thead><tr><td colspan="2" align="center"><strong>misc</strong></td></tr></thead><tbody><tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
+</tbody></table><table><thead><tr><td colspan="2" align="left"><strong>misc</strong></td></tr></thead><tbody><tr><td>2016-04-26</td><td><a href="/logstash-plugins/logstash-input-file/pull/120">fix problem with escaping and delimiter</a></td></tr>
+
+<tr><td>2016-04-26</td><td><a href="/logstash-plugins/logstash-input-file/pull/119">fix problem with escaping and delimiter</a></td></tr>
+
+<tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
 
 <tr><td>2015-05-04</td><td><a href="/Graylog2/graylog2-server/issues/1137">session invalidation starting too much executors</a></td></tr>
 
