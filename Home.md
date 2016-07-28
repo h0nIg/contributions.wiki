@@ -1,4 +1,16 @@
-<table><thead><tr><td colspan="2" align="left"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-04-20</td><td><a href="/ansible/ansible/issues/15493">vars_plugins vault password always empty</a></td></tr>
+<table><thead><tr><td colspan="2" align="center"><strong>ansible</strong></td></tr></thead><tbody><tr><td>2016-07-22</td><td><a href="/cmprescott/ansible-xml/pull/76">add ability to add elements that are xml formatted as yaml multiline</a></td></tr>
+
+<tr><td>2016-05-30</td><td><a href="/cmprescott/ansible-xml/pull/65">further development, multiple fixes</a></td></tr>
+
+<tr><td>2016-05-20</td><td><a href="/ansible/ansible/issues/15939">handler order</a></td></tr>
+
+<tr><td>2016-05-19</td><td><a href="/ansible/ansible-modules-extras/pull/2261">blockinfile: do not always add newline at EOF</a></td></tr>
+
+<tr><td>2016-05-19</td><td><a href="/ansible/ansible-modules-extras/pull/2260">blockinfile: do not always add newline at EOF</a></td></tr>
+
+<tr><td>2016-05-19</td><td><a href="/ansible/ansible-modules-extras/pull/2258">blockinfile: do not always add newline at EOF</a></td></tr>
+
+<tr><td>2016-04-20</td><td><a href="/ansible/ansible/issues/15493">vars_plugins vault password always empty</a></td></tr>
 
 <tr><td>2016-03-07</td><td><a href="/ansible/ansible-modules-extras/issues/1803">win_updates: undefined property</a></td></tr>
 
@@ -50,11 +62,19 @@
 
 <tr><td>2015-10-15</td><td><a href="/ansible/ansible-modules-extras/pull/1111">win_acl: windows 2008 fix + special account fix + strict fix</a></td></tr>
 
-</tbody></table><table><thead><tr><td colspan="2" align="left"><strong>misc</strong></td></tr></thead><tbody><tr><td>2016-04-26</td><td><a href="/logstash-plugins/logstash-input-file/pull/120">fix problem with escaping and delimiter</a></td></tr>
+<tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
+
+</tbody></table><table><thead><tr><td colspan="2" align="center"><strong>misc</strong></td></tr></thead><tbody><tr><td>2016-07-20</td><td><a href="/YvesR/mod_authn_ntlm/issues/17">documentation issues</a></td></tr>
+
+<tr><td>2016-06-10</td><td><a href="/YvesR/mod_authn_ntlm/issues/13">please provide 32&amp;64 bit version</a></td></tr>
+
+<tr><td>2016-06-09</td><td><a href="/wharton/chef-coldfusion10/issues/24">coldfusion 11 / 2016</a></td></tr>
+
+<tr><td>2016-06-01</td><td><a href="/ibauersachs/mod_spnego/issues/2">Missing code</a></td></tr>
+
+<tr><td>2016-04-26</td><td><a href="/logstash-plugins/logstash-input-file/pull/120">fix problem with escaping and delimiter</a></td></tr>
 
 <tr><td>2016-04-26</td><td><a href="/logstash-plugins/logstash-input-file/pull/119">fix problem with escaping and delimiter</a></td></tr>
-
-<tr><td>2015-10-07</td><td><a href="/cmprescott/ansible-xml/pull/34">feature request: get values of xpath</a></td></tr>
 
 <tr><td>2015-05-04</td><td><a href="/Graylog2/graylog2-server/issues/1137">session invalidation starting too much executors</a></td></tr>
 
